@@ -1,0 +1,6 @@
+# Send only what the image needs. Highlights are personal and stay out.
+*
+!nginx.conf
+!dist
+dist/highlights.js
+**/.DS_Store

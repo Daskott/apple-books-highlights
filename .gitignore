@@ -1,0 +1,7 @@
+# Personal highlights
+dist/highlights.js
+data/
+
+.DS_Store
+__pycache__/
+apple-books-highlights.md

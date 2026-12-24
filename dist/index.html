@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Marginalia · Apple Books highlights</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="highlights.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<div class="layout">
+<aside>
+  <div class="brand"><span aria-hidden="true">❞</span> Marginalia</div>
+  <nav aria-label="Library views" id="views">
+    <button data-view="all">All highlights</button>
+    <button data-view="saved">Saved highlights</button>
+    <button data-view="notes">With notes</button>
+  </nav>
+  <details id="shelf" open>
+    <summary>Books <span id="book-count"></span></summary>
+    <nav id="books" aria-label="Books"></nav>
+  </details>
+</aside>
+<main>
+  <header>
+    <div class="eyebrow" id="context">APPLE BOOKS</div>
+    <h1 id="heading">Your highlights</h1>
+    <p id="subtitle"></p>
+  </header>
+  <div class="toolbar">
+    <label class="search"><span aria-hidden="true">⌕</span><input type="search" id="query" placeholder="Search highlights, notes, or books…" aria-label="Search highlights, notes, or books"></label>
+    <button id="refresh">Refresh</button>
+    <button id="random">Surprise me</button>
+  </div>
+  <p id="refresh-help" hidden>Start the local server with <code>python3 serve.py</code> from the project folder, then <a href="http://127.0.0.1:8765">open Marginalia on localhost</a> to refresh from Books.</p>
+  <div class="results-bar">
+    <span id="result-count" role="status"></span>
+    <select id="sort" aria-label="Sort highlights">
+      <option value="new">Newest first</option>
+      <option value="old">Oldest first</option>
+      <option value="book">Book title</option>
+    </select>
+  </div>
+  <section id="results" aria-label="Highlights"></section>
+  <button id="more" hidden>Load more highlights</button>
+</main>
+</div>
+<div id="toast" role="status"></div>
+</body>
+</html>

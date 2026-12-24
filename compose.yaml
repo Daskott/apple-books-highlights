@@ -1,0 +1,8 @@
+services:
+  marginalia:
+    build: .
+    ports:
+      - "8080:80"
+    volumes:
+      - ./data:/data:ro
+    restart: unless-stopped
