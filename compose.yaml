@@ -2,7 +2,8 @@ services:
   marginalia:
     build: .
     ports:
-      - "8080:80"
+      # Only the VM itself can connect. Tailscale Serve passes requests on.
+      - "127.0.0.1:8080:80"
     volumes:
       - ./data:/data:ro
     restart: unless-stopped
